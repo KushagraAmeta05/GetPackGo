@@ -1,0 +1,50 @@
+.main-container {
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+
+.select-loc {
+    width: inherit;
+    height: 500px;
+    /* background-image: url("../images/ahmedabad.jpg"); */
+    /* object-fit: cover; */
+    /* box-sizing: border-box; */
+    align-items: center;
+    position: absolute;
+}
+
+.select-loc img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    position: inherit;
+    z-index: 0;
+}
+
+.loc-box {
+    width: 50%;
+    height: 200px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    background-color: #ccc;
+    position: inherit;
+    z-index: 10;
+    top: 75%;
+    left: 25%;
+    align-items: center;
+}
+
+.loc-box form select .loc-city {
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+.loc-city option {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}

@@ -1,0 +1,56 @@
+.modal-box{
+    top: 40%;
+    opacity: 0;
+    visibility: hidden;
+    /* background: white; */
+    height: auto;
+    width: 480px;
+    /* margin-top:140px; */
+    /* padding: 18px 10px; */
+    border-radius: 5px;
+    box-shadow: 5px 5px 30px rgba(0,0,0,.2);
+
+    font-size: .9rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #212529;
+    text-align: left;
+    background-color: #FFB0B0;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+/* .dropdown-menu
+{
+    font-size: .9rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #212529;
+    text-align: left;
+    background-color: #FFB0B0;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+} */
+
+.my-form .row
+{
+
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.login-form
+{
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.login-form .row
+{
+    margin-left: 0;
+    margin-right: 0;
+}
+
+#first_name_check, #last_name_check, #email_address_check, #user_name_check, #pwd_check, #confirm_pwd_check {
+    color: red;
+}

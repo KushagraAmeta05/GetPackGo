@@ -1,0 +1,24 @@
+body::-webkit-scrollbar {
+    display: none;
+    background-color: #efecec;
+}
+
+.menu-text-size {
+    font-size: 50px!important;
+}
+
+.mainMenu {
+    width: max-content;
+    height: fit-content;
+    display: flex;
+    box-shadow: 6px 6px 10px #888888;
+    color: #ff0000;
+}
+
+.companyLogo {
+    width: fit-content;
+    height: inherit;
+    flex: auto;
+    background-image: url(/images/logo_short.png);
+    background-size: contain;
+}
